@@ -173,4 +173,10 @@ M7 贯穿全程
 - [x] M7 质量与发布 —— 2026-12-30 完成：README 重写、docs 四篇（CLI/提取器/伪装cookie/无人值守）、旧脚本归档 legacy/、
   CI 工作流（2 OS × 2 Python）、CHANGELOG、`uv build` 出 sdist+wheel 并全新 venv 安装验证。
   **CI 模拟实测**：无数据集（干净 clone）时 80 passed + 17 skipped 优雅降级，exitcode 0。97 个测试全绿。
-- [ ] 上传 GitHub（用户执行 gh auth login 后进行）
+- [x] 上传 GitHub —— 2026-12-30 完成：https://github.com/yufangjie1643/biqvge
+  （Public，main 分支，commit 5c49eca；安全核查：版权内容/二进制/缓存均未上传）
+
+## 全部里程碑完成（2026-12-30）
+
+M0 骨架 → M1 核心流水线 → M2 下载健壮性 → M3 网络伪装与身份 → M4 多站点支持 →
+M5 多输出格式 → M6 批量与自动化 → M7 质量与发布 → GitHub 发布。97 个测试全绿。
