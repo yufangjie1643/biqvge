@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# biqudl 运行产物
+cache/
+cache_test*/
+m*out/
+output/
+archive*.txt
+biqudl.conf
+*.info.json
+
+# 测试/实测临时物
+aria2_tasks.txt
+temp.html
+
+# 版权内容与第三方二进制（勿上传）
+downloaded_html*/
+output/
+chrome/
+legacy/output/
+
+# 编辑器
+.vscode/
+.idea/
